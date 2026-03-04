@@ -3,6 +3,7 @@ A fun interactive JavaFX quiz game where players test their knowledge of world f
 
 
 🎮 Game Modes
+
 1️⃣ Classic Mode
 
 Players are shown a flag and must type the correct country name.
